@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Our Universe</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d20;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+nav {
+    background: #111a35;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #64d8ff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #64d8ff;
+}
+
+/* HOME */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background:
+    linear-gradient(rgba(5,10,30,0.65), rgba(5,10,30,0.85)),
+    url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    color: #64d8ff;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.hero-content a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #00a8e8;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* COMMON SECTION */
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    color: #64d8ff;
+    margin-bottom: 30px;
+}
+
+.section-text {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+    font-size: 17px;
+    color: #d4d9e8;
+}
+
+/* ABOUT */
+#about {
+    background: #101a36;
+}
+
+/* PLANETS */
+#planets {
+    background: #080d20;
+}
+
+.planet-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.planet-card {
+    background: #172344;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.planet-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 20px rgba(100,216,255,0.2);
+}
+
+.planet-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.planet-card h3 {
+    color: #64d8ff;
+    margin-bottom: 8px;
+}
+
+/* SPACE OBJECTS */
+#galaxies {
+    background: #101a36;
+}
+
+.object-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.object-card {
+    background: #1a284b;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.object-card h3 {
+    color: #64d8ff;
+    margin-bottom: 10px;
+}
+
+/* SPACE FACTS */
+#facts {
+    background: #080d20;
+    text-align: center;
+}
+
+.fact-box {
+    max-width: 750px;
+    margin: auto;
+    background: #172344;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.fact-box p {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    background: #00a8e8;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #007bb5;
+}
+
+/* PROJECT */
+#project {
+    background: #101a36;
+}
+
+/* FOOTER */
+footer {
+    background: #050916;
+    text-align: center;
+    padding: 22px;
+    color: #aab4d0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">🌌 Our Universe</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#planets">Solar System</a></li>
+        <li><a href="#galaxies">Space Objects</a></li>
+        <li><a href="#facts">Space Facts</a></li>
+        <li><a href="#project">Project</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Discover Our Universe</h1>
+        <p>
+            Explore the mysteries of space, discover amazing planets,
+            galaxies, stars and learn about the wonderful universe around us.
+        </p>
+        <a href="#about">Explore More</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About Our Universe</h2>
+
+    <p class="section-text">
+        The universe is everything that exists, including space, time,
+        matter, energy, planets, stars and galaxies. Scientists believe
+        that the universe began around 13.8 billion years ago with an
+        event known as the Big Bang. It is continuously expanding and
+        contains billions of galaxies. Our Earth is a small part of
+        this enormous universe.
+    </p>
+</section>
+
+<!-- SOLAR SYSTEM -->
+<section id="planets">
+    <h2 class="section-title">Our Solar System</h2>
+
+    <p class="section-text">
+        Our solar system consists of the Sun and eight planets that
+        revolve around it. Each planet has unique features.
+    </p>
+
+    <div class="planet-container">
+
+        <div class="planet-card">
+            <img src="https://images-assets.nasa.gov/image/PIA16853/PIA16853~orig.jpg" alt="Mercury">
+            <h3>Mercury</h3>
+            <p>The smallest planet and the closest planet to the Sun.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="https://images-assets.nasa.gov/image/PIA00114/PIA00114~orig.jpg" alt="Venus">
+            <h3>Venus</h3>
+            <p>The hottest planet in our solar system.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="https://images-assets.nasa.gov/image/PIA18033/PIA18033~orig.jpg" alt="Earth">
+            <h3>Earth</h3>
+            <p>Our home planet and the only known planet with life.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="https://images-assets.nasa.gov/image/PIA04591/PIA04591~orig.jpg" alt="Mars">
+            <h3>Mars</h3>
+            <p>Known as the Red Planet because of its reddish surface.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="https://images-assets.nasa.gov/image/PIA22946/PIA22946~orig.jpg" alt="Jupiter">
+            <h3>Jupiter</h3>
+            <p>The largest planet in our solar system.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="https://images-assets.nasa.gov/image/PIA01364/PIA01364~orig.jpg" alt="Saturn">
+            <h3>Saturn</h3>
+            <p>Famous for its beautiful and visible ring system.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="https://images-assets.nasa.gov/image/PIA18182/PIA18182~orig.jpg" alt="Uranus">
+            <h3>Uranus</h3>
+            <p>An ice giant that rotates on its side.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="https://images-assets.nasa.gov/image/PIA01492/PIA01492~orig.jpg" alt="Neptune">
+            <h3>Neptune</h3>
+            <p>A distant blue planet with extremely strong winds.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- GALAXIES AND SPACE OBJECTS -->
+<section id="galaxies">
+    <h2 class="section-title">Galaxies and Space Objects</h2>
+
+    <p class="section-text">
+        The universe contains many fascinating objects.
+        Here are some important examples.
+    </p>
+
+    <div class="object-container">
+
+        <div class="object-card">
+            <h3>🌌 Milky Way Galaxy</h3>
+            <p>
+                Our solar system is located in the Milky Way,
+                a large spiral galaxy containing billions of stars.
+            </p>
+        </div>
+
+        <div class="object-card">
+            <h3>⭐ Stars</h3>
+            <p>
+                Stars are huge glowing balls of hot gases
+                that produce their own light and heat.
+            </p>
+        </div>
+
+        <div class="object-card">
+            <h3>🕳️ Black Holes</h3>
+            <p>
+                Black holes are regions in space where gravity
+                is so strong that even light cannot escape.
+            </p>
+        </div>
+
+        <div class="object-card">
+            <h3>☄️ Comets</h3>
+            <p>
+                Comets are icy objects that orbit the Sun
+                and can form glowing tails when they approach it.
+            </p>
+        </div>
+
+        <div class="object-card">
+            <h3>🌠 Meteors</h3>
+            <p>
+                Meteors are streaks of light produced when
+                space rocks burn in Earth's atmosphere.
+            </p>
+        </div>
+
+        <div class="object-card">
+            <h3>🌙 Moons</h3>
+            <p>
+                Moons are natural satellites that revolve
+                around planets.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- AMAZING SPACE FACTS -->
+<section id="facts">
+    <h2 class="section-title">Amazing Space Facts</h2>
+
+    <div class="fact-box">
+        <p id="fact">
+            Space is completely silent because sound cannot travel
+            through the vacuum of space.
+        </p>
+
+        <button onclick="showFact()">Discover Another Fact</button>
+    </div>
+</section>
+
+<!-- ABOUT PROJECT -->
+<section id="project">
+    <h2 class="section-title">About This Project</h2>
+
+    <p class="section-text">
+        This website is created as an IT Lab project using HTML,
+        CSS and JavaScript. The main objective is to provide
+        information about our universe in an attractive,
+        interactive and easy-to-understand way. It helps visitors
+        learn about planets, galaxies and different space objects.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 About Our Universe | IT Lab Project</p>
+    <p>Designed using HTML, CSS and JavaScript</p>
+</footer>
+
+<script>
+
+/* SPACE FACTS */
+const facts = [
+    "Space is completely silent because sound cannot travel through the vacuum of space.",
+    "The Sun is a star at the centre of our solar system.",
+    "Jupiter is the largest planet in our solar system.",
+    "Saturn is famous for its beautiful ring system.",
+    "One day on Venus is longer than one year on Venus.",
+    "The Milky Way galaxy contains billions of stars.",
+    "Neutron stars are among the densest objects in the universe.",
+    "Light from the Sun takes about 8 minutes and 20 seconds to reach Earth.",
+    "The Moon is Earth's only natural satellite.",
+    "The universe is continuously expanding."
+];
+
+let factIndex = 0;
+
+function showFact() {
+    factIndex = (factIndex + 1) % facts.length;
+    document.getElementById("fact").innerText = facts[factIndex];
+}
+
+</script>
+
+</body>
+</html>
